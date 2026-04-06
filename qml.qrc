@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>DayComponent.qml</file>
+        <file>icons/icon.png</file>
+        <file>MonthComponent.qml</file>
+    </qresource>
+</RCC>
